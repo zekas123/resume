@@ -1,0 +1,116 @@
+/* 1. Базовые настройки страницы */
+body {
+    background-color: #f4f7f9;
+    color: #333;
+    padding-bottom: 50px;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* 2. Навигация */
+nav {
+    background-color: #2c3e50;
+    padding: 15px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav .btn {
+    color: white !important;
+    font-weight: 500;
+}
+
+/* Активная кнопка в меню */
+.btn-active {
+    background-color: #27ae60 !important;
+    border-color: #27ae60 !important;
+    color: white !important;
+    box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+/* 3. Заголовки */
+h1 {
+    color: #2c3e50;
+    font-weight: 700;
+    margin-top: 20px;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h2 {
+    color: #2980b9;
+    margin-top: 1.5rem;
+    font-weight: 600;
+}
+
+/* 4. Специальные элементы */
+.highlight {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 0.1rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Блоки с оценками */
+.grade-box {
+    background: white;
+    border-left: 5px solid #3498db;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 0 8px 8px 0; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.koodi {
+    font-style: italic;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.paataso {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-top: 1rem;
+    list-style: none; 
+}
+
+/* 5. Стилизация таблиц */
+.arviointi {
+    width: 100%;
+    margin-top: 2rem;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.arviointi th {
+    background-color: #3498db !important;
+    color: white !important;
+    padding: 1rem;
+}
+
+.arviointi td {
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+/* 6. Адаптивность для мобилок */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    nav .btn {
+        width: 100%; 
+    }
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
